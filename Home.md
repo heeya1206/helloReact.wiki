@@ -3,6 +3,22 @@
 * 프론트엔드 라이브러리 
 * 웹개발을 할때 DOM의 관리와 상태값 업데이트를 최소화하고 오직 기능개발에 집중할 수 있게 해준다.
   (비슷한 대표적으로 AngularJs, VueJs, React 등이 있다.)
-* React는 컴포넌트에 집중된 라이브러리이다. 
-* Virtual DOM을 사용하여 변경된 상태만 업데이트하여 효율적이다.
+* React는 사용자 인터페이스를 구축하기 위한 선언적이고 효육적이며 유연한 자바스크립트 라이브러리다. 
+* React는 작고 분리된 조각으로 복잡한 UI를 작성할 수 있다. 
+   https://reactjs.org/tutorial/tutorial.html?no-cache=1#overview
+* 데이터가 변경되면 React는 효율적으로 구성요소를 업데이트하고 다시 랜더링 한다. (Virtual DOM)
    https://www.youtube.com/watch?v=muc2ZF0QIO4
+* React Start Code
+   https://codepen.io/gaearon/pen/oWWQNa?editors=0010
+   컴포넌트를 호출할때 props를 이용해서 값을 전달 할 수 있다.    
+* 인기있는 UI Framework 많음
+   ex) Ant Design React
+ 
+
+
+
+#React특징 
+
+* props / state
+* Life Cycle
+*
