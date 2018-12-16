@@ -26,5 +26,23 @@
 
 # React특징 
 
+* JSX
+  html과 비슷한 문법으로 작성하면 React.createElement를 사용하는 자바스크립트 형태로 변환시켜줌
+  태그는 꼭 닫혀야 한다. 
+  두 대 이상의 엘리먼트는 무조건 하나의 엘리먼트로 감싸져 있어야 한다. (<div></div> / <></> 등으로 전체를 감싸야 함)
+  JSX내부에서 조건부 렌더링을 할때는 삼항연산자를 사용하거나 AND연산자를 사용한다.
+`class App extends Component {
+  render() {
+    return (
+      <div>
+        {
+          1 + 1 === 2 
+            ? (<div>맞아요!</div>)
+            : (<div>틀려요!</div>)
+        }
+      </div>
+    );
+  }
+}`
 * props / state
 * Life Cycle
