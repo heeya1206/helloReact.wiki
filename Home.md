@@ -1,6 +1,7 @@
 # React란?
 
 * 프론트엔드 라이브러리 
+* 지속해서 데이터가 변화하는 대규모 애플리케이션을 구축하기 위한용도로 만들어짐
 * 웹개발을 할때 DOM의 관리와 상태값 업데이트를 최소화하고 오직 기능개발에 집중할 수 있게 해준다.
   (비슷한 대표적으로 AngularJs, VueJs, React 등이 있다.)
 * React는 사용자 인터페이스를 구축하기 위한 선언적이고 효육적이며 유연한 자바스크립트 라이브러리다. 
@@ -8,6 +9,7 @@
    https://reactjs.org/tutorial/tutorial.html?no-cache=1#overview
 * 데이터가 변경되면 React는 효율적으로 구성요소를 업데이트하고 다시 랜더링 한다. (Virtual DOM)
    https://www.youtube.com/watch?v=muc2ZF0QIO4
+   Virtual DOM은 Dom의 변화를 최소화 시켜주는 역할을 한다.
 * React Start Code
    https://codepen.io/gaearon/pen/oWWQNa?editors=0010
    컴포넌트를 호출할때 props를 이용해서 값을 전달 할 수 있다.    
