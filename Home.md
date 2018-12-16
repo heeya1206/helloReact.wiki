@@ -25,6 +25,9 @@
 * Create-react-app 설치
    * 방법1) yarn > yarn global add create-react-app
    * 방법2) npm > npm install -g create-react-app
+* create-react-app hello_react
+* cd hello_react 
+* yarn start 
 
 
 # React특징 
