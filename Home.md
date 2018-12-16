@@ -20,11 +20,11 @@
 
 # React 시작하기
 * create-react-app으로 시작하기
-   react팀에서 제공한 boilerplate
+   react팀에서 제공한 boilerplate로 react기본 구조가 잡혀 있어 사용하기 편리함  
 * Node.js 설치
-   Create-reac-app 설치
-   방법1) yarn > yarn global add create-react-app
-   방법2) npm > npm install -g create-react-app
+* Create-react-app 설치
+   * 방법1) yarn > yarn global add create-react-app
+   * 방법2) npm > npm install -g create-react-app
 
 
 # React특징 
@@ -32,7 +32,7 @@
 * JSX
   * html과 비슷한 문법으로 작성하면 React.createElement를 사용하는 자바스크립트 형태로 변환시켜줌
   * 태그는 꼭 닫혀야 한다. 
-  * 두 대 이상의 엘리먼트는 무조건 하나의 엘리먼트로 감싸져 있어야 한다. (`<div></div> 또는 <></>` 등으로 전체를 감싸야 함)
+  * 두 개 이상의 엘리먼트는 무조건 하나의 엘리먼트로 감싸져 있어야 한다. (`<div></div> 또는 <></>` 등으로 전체를 감싸야 함)
   * JSX내부에서 조건부 렌더링을 할때는 삼항연산자를 사용하거나 AND연산자를 사용한다.
     (https://github.com/heeya1206/helloReact/blob/master/hello-react/src/Sample.js)
 
