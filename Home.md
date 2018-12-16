@@ -16,9 +16,15 @@
  
 
 
+# React 시작하기
+* create-react-app으로 시작하기
+* Node.js 설치
+   Create-reac-app 설치
+   방법1) yarn > yarn global add create-react-app
+   방법2) npm > npm install -g create-react-app
+
 
 #React특징 
 
 * props / state
 * Life Cycle
-*
