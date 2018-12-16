@@ -41,4 +41,5 @@
 
 * props / state
 * Life Cycle
+* 컴포넌트 
 
