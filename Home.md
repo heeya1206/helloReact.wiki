@@ -1,4 +1,4 @@
-#React란?
+# React란?
 
 * 프론트엔드 라이브러리 
 * 웹개발을 할때 DOM의 관리와 상태값 업데이트를 최소화하고 오직 기능개발에 집중할 수 있게 해준다.
@@ -24,7 +24,7 @@
    방법2) npm > npm install -g create-react-app
 
 
-#React특징 
+# React특징 
 
 * props / state
 * Life Cycle
