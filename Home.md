@@ -20,6 +20,7 @@
 
 # React 시작하기
 * create-react-app으로 시작하기
+   * https://facebook.github.io/create-react-app/
    * react팀에서 제공한 boilerplate로 react기본 구조가 잡혀 있어 사용하기 편리함  
 * Node.js 설치
 * Create-react-app 설치
