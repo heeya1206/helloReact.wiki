@@ -8,12 +8,12 @@
 * React는 작고 분리된 조각으로 복잡한 UI를 작성할 수 있다. 
    https://reactjs.org/tutorial/tutorial.html?no-cache=1#overview
 * 데이터가 변경되면 React는 효율적으로 구성요소를 업데이트하고 다시 랜더링 한다. (Virtual DOM)
-   https://d2.naver.com/helloworld/9297403
-   https://www.youtube.com/watch?v=muc2ZF0QIO4
-   Virtual DOM은 Dom의 변화를 최소화 시켜주는 역할을 한다.
+   * https://d2.naver.com/helloworld/9297403
+   * https://www.youtube.com/watch?v=muc2ZF0QIO4
+   * Virtual DOM은 Dom의 변화를 최소화 시켜주는 역할을 한다.
 * React Start Code
-   https://codepen.io/gaearon/pen/oWWQNa?editors=0010
-   컴포넌트를 호출할때 props를 이용해서 값을 전달 할 수 있다.    
+   * https://codepen.io/gaearon/pen/oWWQNa?editors=0010
+   * 컴포넌트를 호출할때 props를 이용해서 값을 전달 할 수 있다.    
 * 인기있는 UI Framework 많음
    ex) Ant Design React
  
