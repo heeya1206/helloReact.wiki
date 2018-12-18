@@ -40,7 +40,24 @@
   * JSX내부에서 조건부 렌더링을 할때는 삼항연산자를 사용하거나 AND연산자를 사용한다.
     (https://github.com/heeya1206/helloReact/blob/master/hello-react/src/Sample.js)
 
-* props / state
-* Life Cycle
 * 컴포넌트 
+  * react는 컴포넌트 단위로 구성됨 ( 재사용 및 읽기 쉬운 코드를 위해 )
+
+* props / state
+  * props : 부모 컴포넌트가 자식에게 주는 값으로 자식컴포넌트에서는 props를 받아오기만 하고 수정이 불가하다.
+  * state : 내부에서 선언하며 내부에서 값을 변경할 수 있다.
+
+* Life Cycle
+  * 컴포넌트가 브라우저에서 나타날때, 사라질때, 업데이트 될 때 호출되는 API
+  * 컴포넌트 초기 생성 
+     * constructor : 컴포넌트가 새로 만들어질때마다 호출 
+     * componentDidMount : 컴포넌트가 화면에 나타나게 됐을때 호출, 외부라이브러리 연동, ajax요청, DOM의 속성을 읽거나 직접변경하는 작업을 진행함 
+  * 컴포넌트 업데이트 
+    * shouldComponentUpdate : 변화가 발생한 부분만 감지하기 위해서 Virtual Dom에 한번 그리는 작업을 하는데 CPU처리량을 줄여주기 위해서 VirtualDOM에 리랜더링하는 것도 불필요한 경우에 방지하기 위해 사용한다. 이 함수는 기본적으로 true를 반환하고 조건에 따라 false를 반환하면 해당 조건에는 render함수를 호출하지 않는다.
+    * componentWillUpdate : shouldComponentUpdate에서 true를 반환할 때만 호출된다. 
+    * componentDidUpdate : render()를 호출하고 난 다음에 발생한다. 이 시점에서는 this.props.와 this.state가 바뀌어 있고 이전값인 prevProps, prevState를 조회할 수 있다. 
+  * 컴포넌트 제거
+    * componentWillUnmount : 이벤트를 제거하고 만약 setTimeout을 걸은 것이 있다면 clearTimeout을 통해 제거한다. 
+
+
 
