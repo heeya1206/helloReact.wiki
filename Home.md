@@ -17,8 +17,6 @@
 * 인기있는 UI Framework 많음
    ex) Ant Design React
  
-
-
 # React 시작하기
 * create-react-app으로 시작하기
    * https://facebook.github.io/create-react-app/
@@ -30,6 +28,23 @@
 * create-react-app hello_react
 * cd hello_react 
 * yarn start 
+
+
+# Virtual DOM
+> https://d2.naver.com/helloworld/9297403
+
+> JSX문법을 사용한 render()호출을 하면 VirtualDOM을 만든다.
+>  ReactDOM.render(
+>       <App/>,
+>     document.getElementById('root')
+>   )
+
+> 앞의 코드의 JSX문법을 변환하면 아래와 같은 javascript코드가 만들어진다.
+> render()함수를 호출할때 React.createElement(App) 객체를 파라메터로 전환하며, render()함수는 React에서 사용하는 타입의 컴포넌트를 사용한다.
+>  ReactDOM.render(
+>     React.createElement(App)
+>   , document.getElementById('root'));
+
 
 
 # React특징 
