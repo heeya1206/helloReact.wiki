@@ -27,7 +27,7 @@
    * 방법2) npm > npm install -g create-react-app
 * create-react-app hello_react
 * cd hello_react 
-* yarn start 
+* yarn start 또는 npm start 
 
 
 # Virtual DOM
